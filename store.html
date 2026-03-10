@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razer Store</title>
+    <link rel="stylesheet" href="store.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="https://assets2.razerzone.com/images/phoenix/razer-ths-logo.svg" alt="Razer Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#">Store</a></li>
+                    <li><a href="#">PC</a></li>
+                    <li><a href="#">Console</a></li>
+                    <li><a href="#">Mobile</a></li>
+                    <li><a href="#">Furniture & Lifestyle</a></li>
+                    <li><a href="#">Gold & Silver</a></li>
+                    <li><a href="#">Community</a></li>
+                    <li><a href="#">Razer.AI</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <a href="#" class="icon-link">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtsLJlHAtkmhnk2DNBj3L_ZQEOnLaQJWAb2A&s" alt="Search">
+                    </a>
+                    <a href="#" class="icon-link">
+                        <img src="data:image/png;base64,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" alt="Cart">
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="banner-content">
+            <p>Razer Holiday Bash: Take home Razer swag and other exclusives with limited-time deals! <a href="#">Pick a Gift ></a></p>
+        </div>
+    </section>
+
+    <section class="category-section">
+        <div class="container">
+            <div class="category-grid">
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/f41fa0e9b4d6cb094ecba2b6086d692a/razer-store-gaming-laptops.webp" alt="Laptops">
+                    <p>Laptops</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/ce225fe276c2dc3a9bff5581e16a27ea/razer-store-gaming-mice.webp" alt="Mice">
+                    <p>Mice</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/8e61de0fa72665b32c8ac9e257b11e5d/razer-store-gaming-mats.webp" alt="Mouse Mats">
+                    <p>Mouse Mats</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/ce225fe276c2dc3a9bff5581e16a27ea/razer-store-gaming-keyboards.webp" alt="Keyboards">
+                    <p>Keyboards</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/3f2536f21e480f761db8eee755f97e27/razer-store-controller.webp" alt="Controllers">
+                    <p>Controllers</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/f41fa0e9b4d6cb094ecba2b6086d692a/razer-store-v2_audio_krakenv4pro_icon_168x150.webp" alt="Audio">
+                    <p>Audio</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/ce225fe276c2dc3a9bff5581e16a27ea/razer-store-gaming-chairs.webp" alt="Chairs">
+                    <p>Chairs</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/ce225fe276c2dc3a9bff5581e16a27ea/razer-store-content-creation.webp" alt="Content Creation">
+                    <p>Content Creation</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/f41fa0e9b4d6cb094ecba2b6086d692a/razer-store-v2_gamer-room_icon_188x150.webp" alt="Gamer Room">
+                    <p>Gamer Room</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/ce225fe276c2dc3a9bff5581e16a27ea/razer-store-apparel-gear.webp" alt="Apparel & Gear">
+                    <p>Apparel & Gear</p>
+                </div>
+                <div class="category-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/ce225fe276c2dc3a9bff5581e16a27ea/razer-store-gift-card_144x150.webp" alt="Gift Card">
+                    <p>Gift Card</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero-section">
+        <div class="container">
+            <h1>DISCOVER GEAR FOR GAMERS. BY GAMERS.</h1>
+            <p class="subtitle">Razer mice, keyboards, headsets, laptops & more</p>
+            <div class="store-locator">
+                <img src="https://assets2.razerzone.com/images/pnx.assets/8a4cf27b0557ec77704bd4de1d471a17/razerstore-icon.svg" alt="Store Icon">
+                <a href="#">Find a RazerStore near you ></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-section">
+        <div class="container">
+            <div class="promo-box">
+                <img src="https://assets2.razerzone.com/images/pnx.assets/d09cf85b02675beb64f4299a972adf74/bfcw-icon.webp" alt="Megaphone">
+                <div class="promo-content">
+                    <h3>Stay Frosty & Get Festive</h3>
+                    <p>With the Razer Esports Green Collection. <a href="#">Shop Now ></a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <h2>BEST SELLERS</h2>
+            <p class="section-subtitle">Join the hype train with the hottest products in our arsenal</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="badge yellow">GIFT WITH PURCHASE</div>
+                    <img src="https://assets3.razerzone.com/5laj2rf23EVxNK2WGaCtV8YwPJ4=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhbc%2Fhd3%2F9874162941982%2Fviper-v3-pro-faker-500x500.png" alt="Razer Viper V3 Pro">
+                    <h3>Razer Viper V3 Pro - Faker Edition</h3>
+                    <p>Ultra-lightweight Symmetrical Wireless Esports Gaming Mouse with HyperPolling 8000 Hz</p>
+                    <div class="product-footer">
+                        <span class="price">US$179.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge blue">37% OFF</div>
+                    <img src="https://assets3.razerzone.com/DUfntBxzqBf4vX9uyw2HS86kDwo=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh69%2Fh35%2F9917794549790%2Fblade-16-s11-black-2-500x500.png" alt="Razer Blade 16">
+                    <h3>Razer Blade 16 - QHD+ 240 Hz OLED - GeForce RTX 5060 - Black</h3>
+                    <p>Ultra-thin 16-inch AMD gaming laptop with NVIDIA GeForce RTX 50 Series graphics</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price">US$1,499.99</span>
+                            <span class="old-price">US$2,399.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge blue">20% OFF</div>
+                    <img src="https://assets3.razerzone.com/tbfXUXyLrdlSlQ8PzreepqWMd0k=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh2a%2Fhd3%2F9538807103518%2Fblackwidow-v3-black-5-500x500.png" alt="Razer BlackWidow V4 Pro">
+                    <h3>Razer BlackWidow V4 Pro - Green Switch - US - Black</h3>
+                    <p>Mechanical Gaming Keyboard with Razer Chroma™ RGB</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price">US$199.99</span>
+                            <span class="old-price">US$249.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge yellow">GIFT WITH PURCHASE</div>
+                    <img src="https://assets3.razerzone.com/IGLejpy9uJjP2M8FsPZTU6rZ-Jg=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh5a%2Fh1c%2F9821720576030%2Fbasilisk-v3-pro-35k-500x500.png" alt="Razer Basilisk V3 Pro 35K">
+                    <h3>Razer Basilisk V3 Pro 35K - Black</h3>
+                    <p>Fully Customizable Wireless Ergonomic RGB Gaming Mouse</p>
+                    <div class="product-footer">
+                        <span class="price">US$159.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <h2>FRESH OFF THE LINE</h2>
+            <p class="section-subtitle">Check out our latest releases to secure the most up-to-date upgrades for your setup</p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="badge blue">US$500 OFF</div>
+                    <img src="https://assets3.razerzone.com/705Z1YGWMxhT83ggz1IpMDI3pJw=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhbe%2Fh38%2F9917794451486%2Fblade-14-p11-black-2-500x500.png" alt="New Razer Blade 14">
+                    <h3>New Razer Blade 14</h3>
+                    <p>Ultra-portable 14-inch AMD gaming laptop with NVIDIA RTX 50 Series graphics</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price-label">From</span>
+                            <span class="price">US$1,799.99</span>
+                            <span class="old-price">US$2,299.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge blue">US$900 OFF</div>
+                    <img src="https://assets3.razerzone.com/DUfntBxzqBf4vX9uyw2HS86kDwo=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh69%2Fh35%2F9917794549790%2Fblade-16-s11-black-2-500x500.png" alt="New Razer Blade 16">
+                    <h3>New Razer Blade 16</h3>
+                    <p>Ultra-thin 16-inch AMD gaming laptop with NVIDIA GeForce RTX 50 Series graphics</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price-label">From</span>
+                            <span class="price">US$1,499.99</span>
+                            <span class="old-price">US$2,399.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge blue">US$1,200 OFF</div>
+                    <img src="https://assets3.razerzone.com/buDySUbJpzLXprNWkAEoV5N8U3Y=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhc0%2Fh35%2F9917794517022%2Fblade-18-k11-black-2-500x500.png" alt="New Razer Blade 18">
+                    <h3>New Razer Blade 18</h3>
+                    <p>Most powerful 18-inch gaming laptop with NVIDIA GeForce RTX 50 Series graphics</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price-label">From</span>
+                            <span class="price">US$2,299.99</span>
+                            <span class="old-price">US$3,499.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge green">NEW</div>
+                    <img src="https://assets3.razerzone.com/RWDlLTnVcHq7icZNzKsIDKo1DUk=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh86%2Fh75%2F9966819770398%2Fraiju%C2%A0v3-pro-black-500x500.png" alt="Razer Raiju V3 Pro">
+                    <h3>Razer Raiju V3 Pro</h3>
+                    <p>Wireless Esports Controller for PlayStation 5 & PC</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price-label">From</span>
+                            <span class="price">US$219.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="anniversary-section">
+        <div class="container">
+            <div class="anniversary-content">
+                <div class="anniversary-left">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/33b0f75b2605668f59d056f13cec54fc/razer-boomslang_notify-me_1920x400.webp" alt="20th Anniversary Logo">
+                </div>
+                <div class="anniversary-right">
+                    <h2>RAZER BOOMSLANG 20TH ANNIVERSARY EDITION</h2>
+                    <h3>THE MOUSE WITH KILLER INSTINCTS. A LEGEND REFORGED.</h3>
+                    <a href="#" class="notify-link">Notify Me ></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section white-collection">
+        <div class="container">
+            <h2>STAY FROSTY & GET FESTIVE</h2>
+            <p class="section-subtitle">With the Razer Phantom White Collection <a href="#">Learn More ></a></p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="badge yellow">GIFT WITH PURCHASE</div>
+                    <img src="https://assets3.razerzone.com/Mkj6EhZILeqOJ3Rbjnd4ntDSG-4=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh18%2Fhbe%2F9977384009758%2Ffirefly-v2-pro-phantom-w-2-500x500.png" alt="Razer Firefly V2 Pro">
+                    <h3>Razer Firefly V2 Pro - Phantom White Edition</h3>
+                    <p>Fully Illuminated RGB Gaming Mouse Mat</p>
+                    <p class="gift-text">Get a Battlefield 6 System Override Soldier Skin* with your purchase.</p>
+                    <div class="product-footer">
+                        <span class="price">US$109.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge green">NEW</div>
+                    <img src="https://assets3.razerzone.com/SnyjTaxto7uwPcO_NAxro4GEVfU=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh7a%2Fhdc%2F9977383190558%2Fbw-v4-75-phantom-w-2-500x500.png" alt="Razer BlackWidow V4 75%">
+                    <h3>Razer BlackWidow V4 75% - Phantom White Edition</h3>
+                    <p>Hot-swappable Mechanical Gaming Keyboard</p>
+                    <div class="product-footer">
+                        <span class="price">US$199.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge green">NEW</div>
+                    <img src="https://assets3.razerzone.com/_qAHZG5vdEcoBfTwNd0mEdDHdfU=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhe9%2Fh28%2F9977255657502%2Fbarracuda-x-chroma-phantom-w-500x500.png" alt="Razer Barracuda X Chroma">
+                    <h3>Razer Barracuda X Chroma - Phantom White Edition</h3>
+                    <p>Wireless Multi-Platform Gaming Headset</p>
+                    <div class="product-footer">
+                        <span class="price">US$139.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge yellow">GIFT WITH PURCHASE</div>
+                    <img src="https://assets3.razerzone.com/aVi7SpNz4PqSuHWL8zUszIdjUfs=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh53%2Fh29%2F9977255690270%2Fkishi-v3-phantom-w-500x500.png" alt="Razer Kishi V3">
+                    <h3>Razer Kishi V3 - Phantom White Edition</h3>
+                    <p>Full-Sized USB C Controller for iPhone & Android</p>
+                    <p class="gift-text">Get a Razer Legendary Aircraft Decal (Metalstorm) with your purchase.</p>
+                    <div class="product-footer">
+                        <span class="price">US$109.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-cards-section">
+        <div class="container">
+            <div class="info-cards-grid">
+                <div class="info-card">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/9ba01f88c7be50eb9ccb60ab3a2d1450/razer-silver-rewards-500x500-(1).webp" alt="Razer Silver Rewards">
+                    <h3>Razer Silver Rewards</h3>
+                </div>
+                <div class="info-card">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/82b6cfc4e44a432379d7364c25384d09/purchaseprograms_500x500.jpg" alt="Purchase Programs">
+                    <h3>Purchase Programs</h3>
+                </div>
+                <div class="info-card">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/2ab734c8c33768c6b7b25d14cbeaf5b1/500x500.webp" alt="Razer Customs">
+                    <h3>Razer Customs</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section exclusive-section">
+        <div class="container">
+            <h2>ONLY AT RAZER</h2>
+            <p class="section-subtitle">Explore unique products and services only available at our official online store <a href="#">View All ></a></p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="badge orange">ONLY AT RAZER</div>
+                    <img src="https://assets3.razerzone.com/xVTxCnt6-WyOgVYIejTrA9Glebc=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhaa%2Fh86%2F9974706208798%2Fgigantus-v2-large-faker-2-500x500.png" alt="Razer Gigantus V2">
+                    <h3>Razer Gigantus V2 - Large - Faker Edition</h3>
+                    <p>Soft gaming mouse mat for speed and control</p>
+                    <div class="product-footer">
+                        <span class="price">US$49.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge blue">38% OFF</div>
+                    <img src="https://assets3.razerzone.com/qn7bR67nSU-yj1j5lmxv4Ee-ue4=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhd3%2Fhea%2F9719861116958%2Fiskur-v2-black-2-500x500.png" alt="Razer Iskur V2">
+                    <h3>Razer Iskur V2</h3>
+                    <p>Gaming Chair with Adaptive Lumbar Support</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price">US$399.99</span>
+                            <span class="old-price">US$649.99</span>
+                        </div>
+                        <button class="btn-buy">PRE ORDER</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge orange">ONLY AT RAZER</div>
+                    <img src="https://assets3.razerzone.com/YikvpsIMcczfA-0WYu41z4PAaYE=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh7e%2Fh21%2F9918591467550%2Fbw-v4-75-barebones-black-500x500.png" alt="Razer BlackWidow V4 75% Barebones">
+                    <h3>Razer BlackWidow V4 75% Barebones</h3>
+                    <p>Hot-swappable Mechanical Gaming Keyboard</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price-label">From</span>
+                            <span class="price">US$139.99</span>
+                        </div>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge orange">ONLY AT RAZER</div>
+                    <img src="https://assets3.razerzone.com/AsW8LPMGHGs4yhLOKkznv6iMF4o=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh21%2Fh0b%2F9447199146014%2Fblue-screen-500x500.png" alt="Razer Blue Screen">
+                    <h3>Razer Blue Screen</h3>
+                    <p>Collapsible Chroma Key Backdrop for Streaming</p>
+                    <div class="product-footer">
+                        <span class="price">US$149.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section esports-section">
+        <div class="container">
+            <h2>RAZER ESPORTS LINE</h2>
+            <p class="section-subtitle">We play to win <a href="#">Learn More ></a></p>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="badge yellow">GIFT WITH PURCHASE</div>
+                    <img src="https://assets3.razerzone.com/bwESQ6e5lqRSSmZGT9anAExN5Uw=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhec%2Fh6a%2F9980073476126%2Fda-v4-pro-esports-gr-500x500.png" alt="Razer DeathAdder V4 Pro">
+                    <h3>Razer DeathAdder V4 Pro</h3>
+                    <p>Ultra-lightweight Ergonomic Wireless Esports Gaming Mouse with Razer™ Optical Scroll Wheel</p>
+                    <div class="product-footer">
+                        <span class="price">US$179.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge yellow">GIFT WITH PURCHASE</div>
+                    <img src="https://assets3.razerzone.com/dq8iW1e1DWTWNXyE5nQgZ_eJAMg=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh95%2Fh6a%2F9980073443358%2Fviper-v3-pro-esports-gr-500x500.png" alt="Razer Viper V3 Pro">
+                    <h3>Razer Viper V3 Pro</h3>
+                    <p>Ultra-lightweight Symmetrical Wireless Esports Gaming Mouse with HyperPolling 8000 Hz</p>
+                    <div class="product-footer">
+                        <span class="price">US$169.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge orange">ONLY AT RAZER</div>
+                    <img src="https://assets3.razerzone.com/F_U74FWprORitWCrGmYmvFdixSI=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhca%2Fh27%2F9980311142430%2Fhuntsman-v3-pro-tkl-8khz-esports-gr-500x500.png" alt="Razer Huntsman V3 Pro Tenkeyless">
+                    <h3>Razer Huntsman V3 Pro Tenkeyless 8KHz</h3>
+                    <p>Analog Optical Esports Keyboard</p>
+                    <div class="product-footer">
+                        <span class="price">US$249.99</span>
+                        <button class="btn-buy">BUY</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge blue">22% OFF</div>
+                    <img src="https://assets3.razerzone.com/zccn0AHbFWwS_EvQkZ7v2hAjk44=/300x300/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh61%2Fh66%2F9705254158366%2Fhuntsman-v3-pro-mini-2-500x500.png" alt="Razer Huntsman V3 Pro Mini">
+                    <h3>Razer Huntsman V3 Pro Mini</h3>
+                    <p>60% Analog Optical Esports Keyboard</p>
+                    <div class="product-footer">
+                        <div class="price-wrapper">
+                            <span class="price">US$139.99</span>
+                            <span class="old-price">US$179.99</span>
+                        </div>
+                        <button class="btn-buy">NOTIFY ME</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="perks-section">
+        <div class="container">
+            <h2>THE PERKS OF RAZER.COM</h2>
+            <div class="perks-grid">
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Store%20(ST)/ST0017-shipping-guide.svg#green" alt="Free Shipping">
+                    <h4>Free Standard Shipping Above US$99</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Store%20(ST)/ST0007-free-return.svg#green" alt="Risk-Free Return">
+                    <h4>Risk-Free Return</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Forums%20(FM)/FM0005-general.svg#green" alt="Day-One Availability">
+                    <h4>Day-One Availability</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Store%20(ST)/ST0018-shopping-bag.svg#green" alt="Largest Selection">
+                    <h4>Largest Selection of Exclusive Gear</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Keyboards%20(KB)/KB0030-premium.svg#green" alt="Be Rewarded">
+                    <h4>Be Rewarded as You Shop</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Store%20(ST)/ST0005-discount.svg#green" alt="Perks & Privileges">
+                    <h4>Countless Perks & Privileges</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Miscellaneous%20(MISC)/MISC0004-calendar.svg#green" alt="Play Now Pay Later">
+                    <h4>Play Now, Pay Later</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/pnx.assets/3dbb3563bac9095dacef6212485128ba/razer-care.svg#white" alt="RazerCare">
+                    <h4>Get Protection With RazerCare</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Software%20(SW)/SW0061-warranties.svg#white" alt="Warranty">
+                    <h4>Up to 5-Year Limited Warranty</h4>
+                </div>
+                <div class="perk-item">
+                    <img src="https://assets2.razerzone.com/images/icon-library/v1/Software%20(SW)/SW0006-chat.svg#white" alt="Customer Support">
+                    <h4>Comprehensive Customer Support</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">RazerStores</a></li>
+                        <li><a href="#">RazerCafe</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                        <li><a href="#">Purchase Programs</a></li>
+                        <li><a href="#">Bulk Order Program</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Only at Razer</a></li>
+                        <li><a href="#">Razer Silver Rewards</a></li>
+                        <li><a href="#">Affiliate</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Chroma RGB</a></li>
+                        <li><a href="#">Concepts</a></li>
+                        <li><a href="#">Esports</a></li>
+                        <li><a href="#">Collabs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Get Help</a></li>
+                        <li><a href="#">Registration & Warranty</a></li>
+                        <li><a href="#">RazerStore Support</a></li>
+                        <li><a href="#">RazerCare</a></li>
+                        <li><a href="#">Manage Razer ID</a></li>
+                        <li><a href="#">Support Videos</a></li>
+                        <li><a href="#">Recycling Program</a></li>
+                        <li><a href="#">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">zVentures</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">AI Gaming Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column social-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0001-facebook-grey.svg" alt="Facebook"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0003-instagram-grey.svg" alt="Instagram"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0018-threads-grey.svg" alt="Threads"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0005-twitter-grey.svg" alt="X"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0008-youtube-grey.svg" alt="YouTube"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0014-tiktok-grey.svg" alt="TikTok"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0009-twitch-grey.svg" alt="Twitch"></a>
+                        <a href="#"><img src="https://assets2.razerzone.com/images/phoenix/SM0015-discord-grey.svg" alt="Discord"></a>
+                    </div>
+                    <p class="tagline">FOR GAMERS. BY GAMERS.™</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 Razer Inc. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Site Map</a>
+                    <a href="#">Legal Terms</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+                <div class="location">
+                    <span>United States</span>
+                    <a href="#">Change Location ></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
